@@ -1,0 +1,1663 @@
+[
+  {
+    "id": "tagine-001",
+    "sku": "TG001",
+    "name": "Tamegroute Green Tagine",
+    "description": "Authentic handmade green glazed tagine crafted by artisans from Tamegroute using traditional Moroccan pottery techniques.",
+    "category": "tagines",
+    "price": 429,
+    "stock": 18,
+    "featured": true,
+    "new": true,
+    "rating": 4.9,
+    "reviews": 186,
+    "images": [
+      "assets/images/products/tagine-001/1.webp",
+      "assets/images/products/tagine-001/2.webp",
+      "assets/images/products/tagine-001/3.webp"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "material": "Natural Clay",
+    "weight": "2.7 kg",
+    "dimensions": {
+      "diameter": "30 cm",
+      "height": "22 cm"
+    },
+    "tags": [
+      "tagine",
+      "handmade",
+      "tamegroute",
+      "kitchen"
+    ],
+    "createdAt": "2026-01-10"
+  },
+  {
+    "id": "tagine-002",
+    "sku": "TG002",
+    "name": "Fez Blue Ceramic Tagine",
+    "description": "Traditional blue ceramic tagine inspired by the famous geometric patterns of Fez craftsmanship.",
+    "category": "tagines",
+    "price": 459,
+    "stock": 14,
+    "featured": true,
+    "new": false,
+    "rating": 4.8,
+    "reviews": 142,
+    "images": [
+      "assets/images/products/tagine-002/1.webp",
+      "assets/images/products/tagine-002/2.webp",
+      "assets/images/products/tagine-002/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Glazed Clay",
+    "weight": "2.9 kg",
+    "dimensions": {
+      "diameter": "32 cm",
+      "height": "23 cm"
+    },
+    "tags": [
+      "tagine",
+      "fez",
+      "ceramic",
+      "traditional"
+    ],
+    "createdAt": "2026-01-14"
+  },
+  {
+    "id": "tagine-003",
+    "sku": "TG003",
+    "name": "Safi Traditional Tagine",
+    "description": "Classic cooking tagine handcrafted in Safi, one of Morocco's oldest pottery cities.",
+    "category": "tagines",
+    "price": 389,
+    "stock": 25,
+    "featured": true,
+    "new": false,
+    "rating": 4.7,
+    "reviews": 118,
+    "images": [
+      "assets/images/products/tagine-003/1.webp",
+      "assets/images/products/tagine-003/2.webp",
+      "assets/images/products/tagine-003/3.webp"
+    ],
+    "colors": [
+      "Terracotta"
+    ],
+    "material": "Clay",
+    "weight": "2.4 kg",
+    "dimensions": {
+      "diameter": "28 cm",
+      "height": "20 cm"
+    },
+    "tags": [
+      "safi",
+      "tagine",
+      "cooking",
+      "pottery"
+    ],
+    "createdAt": "2026-01-18"
+  },
+  {
+    "id": "tagine-004",
+    "sku": "TG004",
+    "name": "Marrakech Handcrafted Tagine",
+    "description": "Elegant handcrafted Moroccan tagine featuring warm earth tones and artisan finishing.",
+    "category": "tagines",
+    "price": 499,
+    "stock": 10,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 76,
+    "images": [
+      "assets/images/products/tagine-004/1.webp",
+      "assets/images/products/tagine-004/2.webp",
+      "assets/images/products/tagine-004/3.webp"
+    ],
+    "colors": [
+      "Brown",
+      "Cream"
+    ],
+    "material": "Premium Clay",
+    "weight": "3 kg",
+    "dimensions": {
+      "diameter": "34 cm",
+      "height": "24 cm"
+    },
+    "tags": [
+      "marrakech",
+      "premium",
+      "tagine",
+      "artisan"
+    ],
+    "createdAt": "2026-01-22"
+  },
+  {
+    "id": "tagine-005",
+    "sku": "TG005",
+    "name": "Chefchaouen Decorative Tagine",
+    "description": "Decorative Moroccan tagine inspired by the blue streets and artistic heritage of Chefchaouen.",
+    "category": "tagines",
+    "price": 349,
+    "stock": 22,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 94,
+    "images": [
+      "assets/images/products/tagine-005/1.webp",
+      "assets/images/products/tagine-005/2.webp",
+      "assets/images/products/tagine-005/3.webp"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "material": "Decorative Ceramic",
+    "weight": "2.2 kg",
+    "dimensions": {
+      "diameter": "26 cm",
+      "height": "18 cm"
+    },
+    "tags": [
+      "chefchaouen",
+      "decor",
+      "ceramic",
+      "tagine"
+    ],
+    "createdAt": "2026-01-28"
+  },
+    {
+    "id": "tea-001",
+    "sku": "TS001",
+    "name": "Fez Silver Tea Pot",
+    "description": "Elegant handcrafted Moroccan teapot inspired by the traditional tea culture of Fez.",
+    "category": "tea_sets",
+    "price": 279,
+    "stock": 30,
+    "featured": true,
+    "new": true,
+    "rating": 4.9,
+    "reviews": 165,
+    "images": [
+      "assets/images/products/tea-001/1.webp",
+      "assets/images/products/tea-001/2.webp",
+      "assets/images/products/tea-001/3.webp"
+    ],
+    "colors": [
+      "Silver"
+    ],
+    "material": "Silver Plated Brass",
+    "weight": "950 g",
+    "dimensions": {
+      "length": "24 cm",
+      "height": "20 cm"
+    },
+    "tags": [
+      "tea",
+      "fez",
+      "teapot",
+      "traditional"
+    ],
+    "createdAt": "2026-02-02"
+  },
+  {
+    "id": "tea-002",
+    "sku": "TS002",
+    "name": "Moroccan Tea Glass Set",
+    "description": "Set of six colorful handcrafted Moroccan tea glasses decorated with authentic patterns.",
+    "category": "tea_sets",
+    "price": 199,
+    "stock": 40,
+    "featured": true,
+    "new": false,
+    "rating": 4.8,
+    "reviews": 212,
+    "images": [
+      "assets/images/products/tea-002/1.webp",
+      "assets/images/products/tea-002/2.webp",
+      "assets/images/products/tea-002/3.webp"
+    ],
+    "colors": [
+      "Multicolor"
+    ],
+    "material": "Decorated Glass",
+    "weight": "1.1 kg",
+    "dimensions": {
+      "height": "10 cm",
+      "diameter": "6 cm"
+    },
+    "tags": [
+      "tea",
+      "glass",
+      "moroccan",
+      "set"
+    ],
+    "createdAt": "2026-02-05"
+  },
+  {
+    "id": "plate-001",
+    "sku": "PL001",
+    "name": "Safi Serving Plate",
+    "description": "Large handmade serving plate from Safi featuring classic Moroccan ceramic artwork.",
+    "category": "plates",
+    "price": 249,
+    "stock": 28,
+    "featured": true,
+    "new": false,
+    "rating": 4.8,
+    "reviews": 138,
+    "images": [
+      "assets/images/products/plate-001/1.webp",
+      "assets/images/products/plate-001/2.webp",
+      "assets/images/products/plate-001/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Glazed Ceramic",
+    "weight": "1.9 kg",
+    "dimensions": {
+      "diameter": "36 cm",
+      "height": "4 cm"
+    },
+    "tags": [
+      "plate",
+      "safi",
+      "serving",
+      "ceramic"
+    ],
+    "createdAt": "2026-02-08"
+  },
+  {
+    "id": "plate-002",
+    "sku": "PL002",
+    "name": "Handmade Couscous Plate",
+    "description": "Traditional handmade Moroccan couscous serving plate perfect for family gatherings.",
+    "category": "plates",
+    "price": 289,
+    "stock": 21,
+    "featured": false,
+    "new": true,
+    "rating": 4.9,
+    "reviews": 102,
+    "images": [
+      "assets/images/products/plate-002/1.webp",
+      "assets/images/products/plate-002/2.webp",
+      "assets/images/products/plate-002/3.webp"
+    ],
+    "colors": [
+      "Ivory",
+      "Blue"
+    ],
+    "material": "Ceramic",
+    "weight": "2.3 kg",
+    "dimensions": {
+      "diameter": "40 cm",
+      "height": "5 cm"
+    },
+    "tags": [
+      "plate",
+      "couscous",
+      "traditional",
+      "serving"
+    ],
+    "createdAt": "2026-02-12"
+  },
+  {
+    "id": "bowl-001",
+    "sku": "BW001",
+    "name": "Tamegroute Bowl",
+    "description": "Handcrafted green glazed bowl from Tamegroute, perfect for soups, salads and serving.",
+    "category": "bowls",
+    "price": 159,
+    "stock": 35,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 174,
+    "images": [
+      "assets/images/products/bowl-001/1.webp",
+      "assets/images/products/bowl-001/2.webp",
+      "assets/images/products/bowl-001/3.webp"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "material": "Natural Clay",
+    "weight": "850 g",
+    "dimensions": {
+      "diameter": "20 cm",
+      "height": "9 cm"
+    },
+    "tags": [
+      "bowl",
+      "tamegroute",
+      "handmade",
+      "kitchen"
+    ],
+    "createdAt": "2026-02-15"
+  },
+    {
+    "id": "cup-001",
+    "sku": "CP001",
+    "name": "Fez Ceramic Mug",
+    "description": "Handcrafted ceramic mug decorated with authentic Fez geometric patterns.",
+    "category": "cups",
+    "price": 119,
+    "stock": 42,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 91,
+    "images": [
+      "assets/images/products/cup-001/1.webp",
+      "assets/images/products/cup-001/2.webp",
+      "assets/images/products/cup-001/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Glazed Ceramic",
+    "weight": "420 g",
+    "dimensions": {
+      "height": "10 cm",
+      "diameter": "8 cm"
+    },
+    "tags": [
+      "cup",
+      "fez",
+      "coffee",
+      "ceramic"
+    ],
+    "createdAt": "2026-02-18"
+  },
+  {
+    "id": "cup-002",
+    "sku": "CP002",
+    "name": "Marrakech Espresso Cup Set",
+    "description": "Set of four handcrafted Moroccan espresso cups with colorful artisan decoration.",
+    "category": "cups",
+    "price": 189,
+    "stock": 26,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 117,
+    "images": [
+      "assets/images/products/cup-002/1.webp",
+      "assets/images/products/cup-002/2.webp",
+      "assets/images/products/cup-002/3.webp"
+    ],
+    "colors": [
+      "Multicolor"
+    ],
+    "material": "Ceramic",
+    "weight": "780 g",
+    "dimensions": {
+      "height": "7 cm",
+      "diameter": "6 cm"
+    },
+    "tags": [
+      "espresso",
+      "cups",
+      "marrakech",
+      "gift"
+    ],
+    "createdAt": "2026-02-20"
+  },
+  {
+    "id": "decor-001",
+    "sku": "DC001",
+    "name": "Fez Mosaic Vase",
+    "description": "Elegant handcrafted Moroccan ceramic vase inspired by traditional Fez mosaic art.",
+    "category": "decoration",
+    "price": 339,
+    "stock": 18,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 79,
+    "images": [
+      "assets/images/products/decor-001/1.webp",
+      "assets/images/products/decor-001/2.webp",
+      "assets/images/products/decor-001/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Ceramic",
+    "weight": "2 kg",
+    "dimensions": {
+      "height": "36 cm",
+      "diameter": "16 cm"
+    },
+    "tags": [
+      "vase",
+      "decor",
+      "fez",
+      "handmade"
+    ],
+    "createdAt": "2026-02-22"
+  },
+  {
+    "id": "decor-002",
+    "sku": "DC002",
+    "name": "Tamegroute Incense Burner",
+    "description": "Traditional handcrafted incense burner finished with the famous green Tamegroute glaze.",
+    "category": "decoration",
+    "price": 149,
+    "stock": 31,
+    "featured": false,
+    "new": false,
+    "rating": 4.7,
+    "reviews": 68,
+    "images": [
+      "assets/images/products/decor-002/1.webp",
+      "assets/images/products/decor-002/2.webp",
+      "assets/images/products/decor-002/3.webp"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "material": "Clay",
+    "weight": "520 g",
+    "dimensions": {
+      "height": "14 cm",
+      "diameter": "12 cm"
+    },
+    "tags": [
+      "incense",
+      "decor",
+      "tamegroute",
+      "home"
+    ],
+    "createdAt": "2026-02-24"
+  },
+  {
+    "id": "decor-003",
+    "sku": "DC003",
+    "name": "Moroccan Ceramic Candle Holder",
+    "description": "Handmade ceramic candle holder bringing warm Moroccan ambiance to any interior.",
+    "category": "decoration",
+    "price": 169,
+    "stock": 29,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 73,
+    "images": [
+      "assets/images/products/decor-003/1.webp",
+      "assets/images/products/decor-003/2.webp",
+      "assets/images/products/decor-003/3.webp"
+    ],
+    "colors": [
+      "White",
+      "Gold"
+    ],
+    "material": "Ceramic",
+    "weight": "640 g",
+    "dimensions": {
+      "height": "18 cm",
+      "diameter": "10 cm"
+    },
+    "tags": [
+      "candle",
+      "decor",
+      "ceramic",
+      "gift"
+    ],
+    "createdAt": "2026-02-26"
+  },
+  {
+    "id": "garden-001",
+    "sku": "GD001",
+    "name": "Safi Garden Planter",
+    "description": "Large handcrafted ceramic planter suitable for indoor and outdoor plants.",
+    "category": "garden",
+    "price": 259,
+    "stock": 20,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 83,
+    "images": [
+      "assets/images/products/garden-001/1.webp",
+      "assets/images/products/garden-001/2.webp",
+      "assets/images/products/garden-001/3.webp"
+    ],
+    "colors": [
+      "Terracotta"
+    ],
+    "material": "Clay",
+    "weight": "3.4 kg",
+    "dimensions": {
+      "height": "30 cm",
+      "diameter": "28 cm"
+    },
+    "tags": [
+      "garden",
+      "planter",
+      "pottery",
+      "plants"
+    ],
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": "traditional-001",
+    "sku": "TR001",
+    "name": "Traditional Water Jar",
+    "description": "Classic Moroccan clay water jar handcrafted using centuries-old pottery techniques.",
+    "category": "traditional",
+    "price": 299,
+    "stock": 15,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 101,
+    "images": [
+      "assets/images/products/traditional-001/1.webp",
+      "assets/images/products/traditional-001/2.webp",
+      "assets/images/products/traditional-001/3.webp"
+    ],
+    "colors": [
+      "Terracotta"
+    ],
+    "material": "Natural Clay",
+    "weight": "4.2 kg",
+    "dimensions": {
+      "height": "42 cm",
+      "diameter": "26 cm"
+    },
+    "tags": [
+      "traditional",
+      "jar",
+      "water",
+      "morocco"
+    ],
+    "createdAt": "2026-03-04"
+  },
+  {
+    "id": "wall-001",
+    "sku": "WD001",
+    "name": "Fez Decorative Wall Plate",
+    "description": "Hand-painted ceramic wall plate inspired by traditional Moroccan artistry.",
+    "category": "wall_decor",
+    "price": 229,
+    "stock": 27,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 88,
+    "images": [
+      "assets/images/products/wall-001/1.webp",
+      "assets/images/products/wall-001/2.webp",
+      "assets/images/products/wall-001/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Ceramic",
+    "weight": "1.3 kg",
+    "dimensions": {
+      "diameter": "32 cm",
+      "height": "3 cm"
+    },
+    "tags": [
+      "wall",
+      "decor",
+      "plate",
+      "fez"
+    ],
+    "createdAt": "2026-03-07"
+  },
+  {
+    "id": "lighting-001",
+    "sku": "LT001",
+    "name": "Moroccan Ceramic Lantern",
+    "description": "Decorative ceramic lantern with handcrafted openings creating beautiful ambient lighting.",
+    "category": "lighting",
+    "price": 359,
+    "stock": 17,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 95,
+    "images": [
+      "assets/images/products/lighting-001/1.webp",
+      "assets/images/products/lighting-001/2.webp",
+      "assets/images/products/lighting-001/3.webp"
+    ],
+    "colors": [
+      "White"
+    ],
+    "material": "Ceramic",
+    "weight": "2.1 kg",
+    "dimensions": {
+      "height": "34 cm",
+      "diameter": "18 cm"
+    },
+    "tags": [
+      "lighting",
+      "lantern",
+      "decor",
+      "moroccan"
+    ],
+    "createdAt": "2026-03-10"
+  },
+  {
+    "id": "gift-001",
+    "sku": "GF001",
+    "name": "Moroccan Pottery Gift Box",
+    "description": "Luxury gift box featuring a curated collection of handcrafted Moroccan pottery pieces.",
+    "category": "gift_sets",
+    "price": 649,
+    "stock": 12,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 64,
+    "images": [
+      "assets/images/products/gift-001/1.webp",
+      "assets/images/products/gift-001/2.webp",
+      "assets/images/products/gift-001/3.webp"
+    ],
+    "colors": [
+      "Multicolor"
+    ],
+    "material": "Mixed Handmade Pottery",
+    "weight": "4.8 kg",
+    "dimensions": {
+      "length": "45 cm",
+      "width": "35 cm",
+      "height": "18 cm"
+    },
+    "tags": [
+      "gift",
+      "premium",
+      "artisan",
+      "morocco"
+    ],
+    "createdAt": "2026-03-12"
+  },
+    {
+    "id": "tagine-006",
+    "sku": "TG006",
+    "name": "Essaouira Ocean Blue Tagine",
+    "description": "Handcrafted Moroccan tagine inspired by the blue coastal colors of Essaouira.",
+    "category": "tagines",
+    "price": 469,
+    "stock": 16,
+    "featured": true,
+    "new": true,
+    "rating": 4.9,
+    "reviews": 121,
+    "images": [
+      "assets/images/products/tagine-006/1.webp",
+      "assets/images/products/tagine-006/2.webp",
+      "assets/images/products/tagine-006/3.webp"
+    ],
+    "colors": [
+      "Ocean Blue"
+    ],
+    "material": "Glazed Clay",
+    "weight": "2.8 kg",
+    "dimensions": {
+      "diameter": "31 cm",
+      "height": "22 cm"
+    },
+    "tags": [
+      "tagine",
+      "essaouira",
+      "handmade",
+      "kitchen"
+    ],
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "tagine-007",
+    "sku": "TG007",
+    "name": "Meknes Heritage Tagine",
+    "description": "Traditional Moroccan tagine decorated with heritage-inspired motifs from Meknes.",
+    "category": "tagines",
+    "price": 439,
+    "stock": 19,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 97,
+    "images": [
+      "assets/images/products/tagine-007/1.webp",
+      "assets/images/products/tagine-007/2.webp",
+      "assets/images/products/tagine-007/3.webp"
+    ],
+    "colors": [
+      "Brown",
+      "Ivory"
+    ],
+    "material": "Clay",
+    "weight": "2.6 kg",
+    "dimensions": {
+      "diameter": "30 cm",
+      "height": "21 cm"
+    },
+    "tags": [
+      "meknes",
+      "tagine",
+      "traditional",
+      "artisan"
+    ],
+    "createdAt": "2026-03-18"
+  },
+  {
+    "id": "tea-003",
+    "sku": "TS003",
+    "name": "Luxury Moroccan Tea Tray",
+    "description": "Large handcrafted serving tray designed for traditional Moroccan tea ceremonies.",
+    "category": "tea_sets",
+    "price": 329,
+    "stock": 24,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 133,
+    "images": [
+      "assets/images/products/tea-003/1.webp",
+      "assets/images/products/tea-003/2.webp",
+      "assets/images/products/tea-003/3.webp"
+    ],
+    "colors": [
+      "Silver"
+    ],
+    "material": "Engraved Metal",
+    "weight": "1.7 kg",
+    "dimensions": {
+      "length": "48 cm",
+      "width": "32 cm"
+    },
+    "tags": [
+      "tea",
+      "tray",
+      "serving",
+      "moroccan"
+    ],
+    "createdAt": "2026-03-20"
+  },
+  {
+    "id": "plate-003",
+    "sku": "PL003",
+    "name": "Fez Mosaic Dinner Plate",
+    "description": "Premium handcrafted dinner plate featuring traditional Fez geometric artwork.",
+    "category": "plates",
+    "price": 219,
+    "stock": 32,
+    "featured": true,
+    "new": false,
+    "rating": 4.8,
+    "reviews": 126,
+    "images": [
+      "assets/images/products/plate-003/1.webp",
+      "assets/images/products/plate-003/2.webp",
+      "assets/images/products/plate-003/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Ceramic",
+    "weight": "1.2 kg",
+    "dimensions": {
+      "diameter": "29 cm",
+      "height": "3 cm"
+    },
+    "tags": [
+      "plate",
+      "fez",
+      "dinner",
+      "ceramic"
+    ],
+    "createdAt": "2026-03-23"
+  },
+  {
+    "id": "bowl-002",
+    "sku": "BW002",
+    "name": "Marrakech Salad Bowl",
+    "description": "Large handcrafted ceramic bowl perfect for salads and family serving.",
+    "category": "bowls",
+    "price": 189,
+    "stock": 27,
+    "featured": false,
+    "new": true,
+    "rating": 4.7,
+    "reviews": 88,
+    "images": [
+      "assets/images/products/bowl-002/1.webp",
+      "assets/images/products/bowl-002/2.webp",
+      "assets/images/products/bowl-002/3.webp"
+    ],
+    "colors": [
+      "Cream",
+      "Brown"
+    ],
+    "material": "Clay",
+    "weight": "1.1 kg",
+    "dimensions": {
+      "diameter": "24 cm",
+      "height": "10 cm"
+    },
+    "tags": [
+      "bowl",
+      "salad",
+      "marrakech",
+      "kitchen"
+    ],
+    "createdAt": "2026-03-25"
+  },
+  {
+    "id": "decor-004",
+    "sku": "DC004",
+    "name": "Safi Decorative Vase",
+    "description": "Elegant handcrafted ceramic vase inspired by Safi's pottery traditions.",
+    "category": "decoration",
+    "price": 359,
+    "stock": 14,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 72,
+    "images": [
+      "assets/images/products/decor-004/1.webp",
+      "assets/images/products/decor-004/2.webp",
+      "assets/images/products/decor-004/3.webp"
+    ],
+    "colors": [
+      "Turquoise",
+      "White"
+    ],
+    "material": "Ceramic",
+    "weight": "2.3 kg",
+    "dimensions": {
+      "height": "38 cm",
+      "diameter": "17 cm"
+    },
+    "tags": [
+      "vase",
+      "decor",
+      "safi",
+      "artisan"
+    ],
+    "createdAt": "2026-03-28"
+  },
+    {
+    "id": "garden-002",
+    "sku": "GD002",
+    "name": "Tamegroute Green Planter",
+    "description": "Handcrafted green glazed planter made by artisans from Tamegroute, perfect for indoor plants.",
+    "category": "garden",
+    "price": 239,
+    "stock": 22,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 97,
+    "images": [
+      "assets/images/products/garden-002/1.webp",
+      "assets/images/products/garden-002/2.webp",
+      "assets/images/products/garden-002/3.webp"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "material": "Natural Clay",
+    "weight": "2.8 kg",
+    "dimensions": {
+      "height": "27 cm",
+      "diameter": "24 cm"
+    },
+    "tags": [
+      "garden",
+      "planter",
+      "tamegroute",
+      "plants"
+    ],
+    "createdAt": "2026-04-01"
+  },
+  {
+    "id": "garden-003",
+    "sku": "GD003",
+    "name": "Fez Mosaic Flower Pot",
+    "description": "Decorative ceramic flower pot featuring classic Fez mosaic artwork.",
+    "category": "garden",
+    "price": 209,
+    "stock": 29,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 84,
+    "images": [
+      "assets/images/products/garden-003/1.webp",
+      "assets/images/products/garden-003/2.webp",
+      "assets/images/products/garden-003/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Ceramic",
+    "weight": "2.2 kg",
+    "dimensions": {
+      "height": "24 cm",
+      "diameter": "22 cm"
+    },
+    "tags": [
+      "flower",
+      "pot",
+      "fez",
+      "garden"
+    ],
+    "createdAt": "2026-04-04"
+  },
+  {
+    "id": "traditional-002",
+    "sku": "TR002",
+    "name": "Moroccan Clay Water Jug",
+    "description": "Traditional handcrafted clay jug designed to naturally keep water cool.",
+    "category": "traditional",
+    "price": 279,
+    "stock": 18,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 116,
+    "images": [
+      "assets/images/products/traditional-002/1.webp",
+      "assets/images/products/traditional-002/2.webp",
+      "assets/images/products/traditional-002/3.webp"
+    ],
+    "colors": [
+      "Terracotta"
+    ],
+    "material": "Natural Clay",
+    "weight": "3.6 kg",
+    "dimensions": {
+      "height": "38 cm",
+      "diameter": "20 cm"
+    },
+    "tags": [
+      "traditional",
+      "water",
+      "jug",
+      "clay"
+    ],
+    "createdAt": "2026-04-06"
+  },
+  {
+    "id": "wall-002",
+    "sku": "WD002",
+    "name": "Chefchaouen Wall Plate",
+    "description": "Decorative ceramic wall plate inspired by the iconic blue city of Chefchaouen.",
+    "category": "wall_decor",
+    "price": 249,
+    "stock": 24,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 93,
+    "images": [
+      "assets/images/products/wall-002/1.webp",
+      "assets/images/products/wall-002/2.webp",
+      "assets/images/products/wall-002/3.webp"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "material": "Ceramic",
+    "weight": "1.5 kg",
+    "dimensions": {
+      "diameter": "34 cm",
+      "height": "3 cm"
+    },
+    "tags": [
+      "wall",
+      "decor",
+      "chefchaouen",
+      "ceramic"
+    ],
+    "createdAt": "2026-04-08"
+  },
+  {
+    "id": "lighting-002",
+    "sku": "LT002",
+    "name": "Fez Ceramic Table Lamp",
+    "description": "Elegant handcrafted ceramic table lamp decorated with authentic Moroccan motifs.",
+    "category": "lighting",
+    "price": 429,
+    "stock": 13,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 81,
+    "images": [
+      "assets/images/products/lighting-002/1.webp",
+      "assets/images/products/lighting-002/2.webp",
+      "assets/images/products/lighting-002/3.webp"
+    ],
+    "colors": [
+      "White",
+      "Blue"
+    ],
+    "material": "Ceramic",
+    "weight": "2.7 kg",
+    "dimensions": {
+      "height": "42 cm",
+      "diameter": "22 cm"
+    },
+    "tags": [
+      "lamp",
+      "lighting",
+      "fez",
+      "decor"
+    ],
+    "createdAt": "2026-04-11"
+  },
+  {
+    "id": "gift-002",
+    "sku": "GF002",
+    "name": "Moroccan Tea Gift Set",
+    "description": "Luxury handcrafted Moroccan tea set including teapot, tray and decorated glasses.",
+    "category": "gift_sets",
+    "price": 899,
+    "stock": 10,
+    "featured": true,
+    "new": false,
+    "rating": 5.0,
+    "reviews": 105,
+    "images": [
+      "assets/images/products/gift-002/1.webp",
+      "assets/images/products/gift-002/2.webp",
+      "assets/images/products/gift-002/3.webp"
+    ],
+    "colors": [
+      "Silver",
+      "Gold"
+    ],
+    "material": "Mixed Materials",
+    "weight": "5.6 kg",
+    "dimensions": {
+      "length": "52 cm",
+      "width": "36 cm",
+      "height": "18 cm"
+    },
+    "tags": [
+      "gift",
+      "tea",
+      "premium",
+      "luxury"
+    ],
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "gift-003",
+    "sku": "GF003",
+    "name": "Moroccan Home Decor Collection",
+    "description": "Premium artisan collection featuring handcrafted pottery and decorative ceramics.",
+    "category": "gift_sets",
+    "price": 1099,
+    "stock": 8,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 67,
+    "images": [
+      "assets/images/products/gift-003/1.webp",
+      "assets/images/products/gift-003/2.webp",
+      "assets/images/products/gift-003/3.webp"
+    ],
+    "colors": [
+      "Multicolor"
+    ],
+    "material": "Handmade Pottery",
+    "weight": "6.2 kg",
+    "dimensions": {
+      "length": "60 cm",
+      "width": "40 cm",
+      "height": "24 cm"
+    },
+    "tags": [
+      "gift",
+      "decor",
+      "artisan",
+      "collection"
+    ],
+    "createdAt": "2026-04-18"
+  },
+    {
+    "id": "tagine-008",
+    "sku": "TG008",
+    "name": "Royal Fez Family Tagine",
+    "description": "Large handcrafted family-size tagine inspired by the royal ceramic workshops of Fez.",
+    "category": "tagines",
+    "price": 549,
+    "stock": 11,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 142,
+    "images": [
+      "assets/images/products/tagine-008/1.webp",
+      "assets/images/products/tagine-008/2.webp",
+      "assets/images/products/tagine-008/3.webp"
+    ],
+    "colors": ["Blue", "White"],
+    "material": "Premium Ceramic",
+    "weight": "3.8 kg",
+    "dimensions": {
+      "diameter": "36 cm",
+      "height": "25 cm"
+    },
+    "tags": ["tagine", "family", "premium", "fez"],
+    "createdAt": "2026-04-20"
+  },
+  {
+    "id": "tea-004",
+    "sku": "TS004",
+    "name": "Atlas Mint Tea Set",
+    "description": "Elegant Moroccan tea serving set inspired by the Atlas Mountains.",
+    "category": "tea_sets",
+    "price": 449,
+    "stock": 18,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 123,
+    "images": [
+      "assets/images/products/tea-004/1.webp",
+      "assets/images/products/tea-004/2.webp",
+      "assets/images/products/tea-004/3.webp"
+    ],
+    "colors": ["Silver"],
+    "material": "Silver Plated",
+    "weight": "2.1 kg",
+    "dimensions": {
+      "length": "45 cm",
+      "width": "28 cm"
+    },
+    "tags": ["tea", "atlas", "serving", "traditional"],
+    "createdAt": "2026-04-22"
+  },
+  {
+    "id": "plate-004",
+    "sku": "PL004",
+    "name": "Marrakech Serving Platter",
+    "description": "Large handcrafted serving platter decorated with colorful Marrakech motifs.",
+    "category": "plates",
+    "price": 319,
+    "stock": 23,
+    "featured": true,
+    "new": true,
+    "rating": 4.9,
+    "reviews": 87,
+    "images": [
+      "assets/images/products/plate-004/1.webp",
+      "assets/images/products/plate-004/2.webp",
+      "assets/images/products/plate-004/3.webp"
+    ],
+    "colors": ["Red", "White"],
+    "material": "Ceramic",
+    "weight": "2.5 kg",
+    "dimensions": {
+      "diameter": "42 cm",
+      "height": "5 cm"
+    },
+    "tags": ["plate", "serving", "marrakech", "artisan"],
+    "createdAt": "2026-04-24"
+  },
+  {
+    "id": "bowl-003",
+    "sku": "BW003",
+    "name": "Safi Soup Bowl Set",
+    "description": "Set of four handmade ceramic soup bowls crafted in Safi.",
+    "category": "bowls",
+    "price": 229,
+    "stock": 28,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 91,
+    "images": [
+      "assets/images/products/bowl-003/1.webp",
+      "assets/images/products/bowl-003/2.webp",
+      "assets/images/products/bowl-003/3.webp"
+    ],
+    "colors": ["Blue", "Ivory"],
+    "material": "Ceramic",
+    "weight": "1.6 kg",
+    "dimensions": {
+      "diameter": "18 cm",
+      "height": "8 cm"
+    },
+    "tags": ["bowl", "soup", "safi", "kitchen"],
+    "createdAt": "2026-04-26"
+  },
+  {
+    "id": "cup-003",
+    "sku": "CP003",
+    "name": "Blue Medina Coffee Mug",
+    "description": "Handcrafted ceramic coffee mug inspired by Morocco's historic medinas.",
+    "category": "cups",
+    "price": 129,
+    "stock": 36,
+    "featured": false,
+    "new": false,
+    "rating": 4.7,
+    "reviews": 74,
+    "images": [
+      "assets/images/products/cup-003/1.webp",
+      "assets/images/products/cup-003/2.webp",
+      "assets/images/products/cup-003/3.webp"
+    ],
+    "colors": ["Blue"],
+    "material": "Ceramic",
+    "weight": "390 g",
+    "dimensions": {
+      "height": "10 cm",
+      "diameter": "8 cm"
+    },
+    "tags": ["coffee", "cup", "medina", "ceramic"],
+    "createdAt": "2026-04-28"
+  },
+  {
+    "id": "decor-005",
+    "sku": "DC005",
+    "name": "Moroccan Ceramic Fruit Bowl",
+    "description": "Decorative fruit bowl handcrafted with authentic Moroccan patterns.",
+    "category": "decoration",
+    "price": 279,
+    "stock": 20,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 95,
+    "images": [
+      "assets/images/products/decor-005/1.webp",
+      "assets/images/products/decor-005/2.webp",
+      "assets/images/products/decor-005/3.webp"
+    ],
+    "colors": ["White", "Blue"],
+    "material": "Ceramic",
+    "weight": "1.8 kg",
+    "dimensions": {
+      "diameter": "30 cm",
+      "height": "12 cm"
+    },
+    "tags": ["decor", "fruit", "bowl", "artisan"],
+    "createdAt": "2026-05-01"
+  },
+  {
+    "id": "garden-004",
+    "sku": "GD004",
+    "name": "Rustic Clay Planter",
+    "description": "Natural handmade clay planter suitable for herbs and decorative plants.",
+    "category": "garden",
+    "price": 189,
+    "stock": 34,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 69,
+    "images": [
+      "assets/images/products/garden-004/1.webp",
+      "assets/images/products/garden-004/2.webp",
+      "assets/images/products/garden-004/3.webp"
+    ],
+    "colors": ["Terracotta"],
+    "material": "Clay",
+    "weight": "2.4 kg",
+    "dimensions": {
+      "height": "25 cm",
+      "diameter": "23 cm"
+    },
+    "tags": ["garden", "plants", "pot", "clay"],
+    "createdAt": "2026-05-03"
+  },
+  {
+    "id": "lighting-003",
+    "sku": "LT003",
+    "name": "Marrakech Hanging Lantern",
+    "description": "Traditional Moroccan hanging ceramic lantern with handcrafted cut-out patterns.",
+    "category": "lighting",
+    "price": 469,
+    "stock": 12,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 89,
+    "images": [
+      "assets/images/products/lighting-003/1.webp",
+      "assets/images/products/lighting-003/2.webp",
+      "assets/images/products/lighting-003/3.webp"
+    ],
+    "colors": ["White"],
+    "material": "Ceramic",
+    "weight": "2.9 kg",
+    "dimensions": {
+      "height": "45 cm",
+      "diameter": "22 cm"
+    },
+    "tags": ["lantern", "lighting", "marrakech", "decor"],
+    "createdAt": "2026-05-05"
+  },
+  {
+    "id": "traditional-003",
+    "sku": "TR003",
+    "name": "Safi Olive Storage Jar",
+    "description": "Traditional handcrafted ceramic jar perfect for storing olives and preserved foods.",
+    "category": "traditional",
+    "price": 339,
+    "stock": 16,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 111,
+    "images": [
+      "assets/images/products/traditional-003/1.webp",
+      "assets/images/products/traditional-003/2.webp",
+      "assets/images/products/traditional-003/3.webp"
+    ],
+    "colors": ["Terracotta"],
+    "material": "Natural Clay",
+    "weight": "4.5 kg",
+    "dimensions": {
+      "height": "46 cm",
+      "diameter": "28 cm"
+    },
+    "tags": ["jar", "traditional", "storage", "safi"],
+    "createdAt": "2026-05-08"
+  },
+    {
+    "id": "cup-004",
+    "sku": "CP004",
+    "name": "Chefchaouen Artisan Mug",
+    "description": "Handcrafted ceramic mug inspired by the iconic blue streets of Chefchaouen.",
+    "category": "cups",
+    "price": 139,
+    "stock": 31,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 82,
+    "images": [
+      "assets/images/products/cup-004/1.webp",
+      "assets/images/products/cup-004/2.webp",
+      "assets/images/products/cup-004/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "material": "Ceramic",
+    "weight": "420 g",
+    "dimensions": {
+      "height": "11 cm",
+      "diameter": "8 cm"
+    },
+    "tags": [
+      "cup",
+      "chefchaouen",
+      "coffee",
+      "handmade"
+    ],
+    "createdAt": "2026-05-10"
+  },
+  {
+    "id": "plate-005",
+    "sku": "PL005",
+    "name": "Atlas Dinner Plate",
+    "description": "Premium handcrafted dinner plate inspired by the Atlas Mountains.",
+    "category": "plates",
+    "price": 249,
+    "stock": 24,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 96,
+    "images": [
+      "assets/images/products/plate-005/1.webp",
+      "assets/images/products/plate-005/2.webp",
+      "assets/images/products/plate-005/3.webp"
+    ],
+    "colors": [
+      "White",
+      "Blue"
+    ],
+    "material": "Ceramic",
+    "weight": "1.4 kg",
+    "dimensions": {
+      "diameter": "31 cm",
+      "height": "3 cm"
+    },
+    "tags": [
+      "plate",
+      "atlas",
+      "dinner",
+      "ceramic"
+    ],
+    "createdAt": "2026-05-12"
+  },
+  {
+    "id": "decor-006",
+    "sku": "DC006",
+    "name": "Fez Decorative Jar",
+    "description": "Elegant handcrafted decorative ceramic jar featuring traditional Fez motifs.",
+    "category": "decoration",
+    "price": 319,
+    "stock": 18,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 75,
+    "images": [
+      "assets/images/products/decor-006/1.webp",
+      "assets/images/products/decor-006/2.webp",
+      "assets/images/products/decor-006/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "Gold"
+    ],
+    "material": "Ceramic",
+    "weight": "2.1 kg",
+    "dimensions": {
+      "height": "34 cm",
+      "diameter": "18 cm"
+    },
+    "tags": [
+      "decor",
+      "jar",
+      "fez",
+      "artisan"
+    ],
+    "createdAt": "2026-05-14"
+  },
+  {
+    "id": "bowl-004",
+    "sku": "BW004",
+    "name": "Traditional Couscous Bowl",
+    "description": "Large handcrafted bowl specially designed for serving traditional Moroccan couscous.",
+    "category": "bowls",
+    "price": 219,
+    "stock": 26,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 103,
+    "images": [
+      "assets/images/products/bowl-004/1.webp",
+      "assets/images/products/bowl-004/2.webp",
+      "assets/images/products/bowl-004/3.webp"
+    ],
+    "colors": [
+      "Terracotta"
+    ],
+    "material": "Clay",
+    "weight": "1.7 kg",
+    "dimensions": {
+      "diameter": "28 cm",
+      "height": "11 cm"
+    },
+    "tags": [
+      "bowl",
+      "couscous",
+      "traditional",
+      "kitchen"
+    ],
+    "createdAt": "2026-05-16"
+  },
+  {
+    "id": "garden-005",
+    "sku": "GD005",
+    "name": "Moroccan Herb Planter",
+    "description": "Compact handcrafted ceramic planter ideal for herbs and small indoor plants.",
+    "category": "garden",
+    "price": 169,
+    "stock": 35,
+    "featured": false,
+    "new": true,
+    "rating": 4.8,
+    "reviews": 71,
+    "images": [
+      "assets/images/products/garden-005/1.webp",
+      "assets/images/products/garden-005/2.webp",
+      "assets/images/products/garden-005/3.webp"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "material": "Clay",
+    "weight": "1.5 kg",
+    "dimensions": {
+      "height": "20 cm",
+      "diameter": "18 cm"
+    },
+    "tags": [
+      "garden",
+      "herbs",
+      "planter",
+      "plants"
+    ],
+    "createdAt": "2026-05-18"
+  },
+  {
+    "id": "traditional-004",
+    "sku": "TR004",
+    "name": "Moroccan Storage Pot",
+    "description": "Traditional handcrafted pottery storage pot for grains, spices and dry foods.",
+    "category": "traditional",
+    "price": 359,
+    "stock": 14,
+    "featured": true,
+    "new": false,
+    "rating": 4.9,
+    "reviews": 87,
+    "images": [
+      "assets/images/products/traditional-004/1.webp",
+      "assets/images/products/traditional-004/2.webp",
+      "assets/images/products/traditional-004/3.webp"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "material": "Natural Clay",
+    "weight": "4.1 kg",
+    "dimensions": {
+      "height": "44 cm",
+      "diameter": "26 cm"
+    },
+    "tags": [
+      "storage",
+      "pot",
+      "traditional",
+      "clay"
+    ],
+    "createdAt": "2026-05-20"
+  },
+  {
+    "id": "wall-003",
+    "sku": "WD003",
+    "name": "Moroccan Mosaic Wall Art",
+    "description": "Decorative handcrafted ceramic wall artwork inspired by Moroccan mosaics.",
+    "category": "wall_decor",
+    "price": 389,
+    "stock": 15,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 79,
+    "images": [
+      "assets/images/products/wall-003/1.webp",
+      "assets/images/products/wall-003/2.webp",
+      "assets/images/products/wall-003/3.webp"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gold"
+    ],
+    "material": "Ceramic",
+    "weight": "2.4 kg",
+    "dimensions": {
+      "diameter": "40 cm",
+      "height": "4 cm"
+    },
+    "tags": [
+      "wall",
+      "decor",
+      "mosaic",
+      "artisan"
+    ],
+    "createdAt": "2026-05-22"
+  },
+  {
+    "id": "gift-004",
+    "sku": "GF004",
+    "name": "Royal Moroccan Artisan Collection",
+    "description": "Exclusive luxury collection featuring Morocco's finest handcrafted pottery and ceramic masterpieces.",
+    "category": "gift_sets",
+    "price": 1499,
+    "stock": 6,
+    "featured": true,
+    "new": true,
+    "rating": 5.0,
+    "reviews": 58,
+    "images": [
+      "assets/images/products/gift-004/1.webp",
+      "assets/images/products/gift-004/2.webp",
+      "assets/images/products/gift-004/3.webp"
+    ],
+    "colors": [
+      "Multicolor"
+    ],
+    "material": "Premium Handmade Pottery",
+    "weight": "7.8 kg",
+    "dimensions": {
+      "length": "65 cm",
+      "width": "45 cm",
+      "height": "28 cm"
+    },
+    "tags": [
+      "gift",
+      "luxury",
+      "artisan",
+      "premium"
+    ],
+    "createdAt": "2026-05-25"
+  }
+]

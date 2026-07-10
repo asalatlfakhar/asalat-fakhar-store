@@ -1,0 +1,2711 @@
+/*==========================================================
+                    أصالة الفخار المغربي
+                    ANIMATIONS.CSS
+                    Version 1.0
+==========================================================*/
+
+/*==========================================================
+                    ANIMATION VARIABLES
+==========================================================*/
+
+:root{
+
+    --animation-fast:.25s;
+
+    --animation-normal:.45s;
+
+    --animation-slow:.8s;
+
+    --animation-extra:1.2s;
+
+    --ease:cubic-bezier(.4,0,.2,1);
+
+}
+
+/*==========================================================
+                    FADE IN
+==========================================================*/
+
+.fade-in{
+
+    animation:fadeIn var(--animation-normal) var(--ease) both;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/*==========================================================
+                    FADE UP
+==========================================================*/
+
+.fade-up{
+
+    animation:fadeUp var(--animation-slow) var(--ease) both;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    FADE DOWN
+==========================================================*/
+
+.fade-down{
+
+    animation:fadeDown var(--animation-slow) var(--ease) both;
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    FADE LEFT
+==========================================================*/
+
+.fade-left{
+
+    animation:fadeLeft var(--animation-slow) var(--ease) both;
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================================
+                    FADE RIGHT
+==========================================================*/
+
+.fade-right{
+
+    animation:fadeRight var(--animation-slow) var(--ease) both;
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================================
+                    FADE SCALE
+==========================================================*/
+
+.fade-scale{
+
+    animation:fadeScale .7s var(--ease) both;
+
+}
+
+@keyframes fadeScale{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.9);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    FADE ROTATE
+==========================================================*/
+
+.fade-rotate{
+
+    animation:fadeRotate .8s var(--ease) both;
+
+}
+
+@keyframes fadeRotate{
+
+    from{
+
+        opacity:0;
+
+        transform:rotate(-8deg) scale(.92);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:rotate(0) scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    STAGGER DELAYS
+==========================================================*/
+
+.delay-1{
+
+    animation-delay:.1s;
+
+}
+
+.delay-2{
+
+    animation-delay:.2s;
+
+}
+
+.delay-3{
+
+    animation-delay:.3s;
+
+}
+
+.delay-4{
+
+    animation-delay:.4s;
+
+}
+
+.delay-5{
+
+    animation-delay:.5s;
+
+}
+
+.delay-6{
+
+    animation-delay:.6s;
+
+}
+/*==========================================================
+                    ZOOM IN
+==========================================================*/
+
+.zoom-in{
+
+    animation:zoomIn .6s var(--ease) both;
+
+}
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.75);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    ZOOM OUT
+==========================================================*/
+
+.zoom-out{
+
+    animation:zoomOut .6s var(--ease) both;
+
+}
+
+@keyframes zoomOut{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(1.25);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    POP IN
+==========================================================*/
+
+.pop-in{
+
+    animation:popIn .45s ease-out both;
+
+}
+
+@keyframes popIn{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(.5);
+
+    }
+
+    70%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    ROTATE IN
+==========================================================*/
+
+.rotate-in{
+
+    animation:rotateIn .8s var(--ease) both;
+
+}
+
+@keyframes rotateIn{
+
+    from{
+
+        opacity:0;
+
+        transform:rotate(-20deg) scale(.85);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:rotate(0) scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    FLIP X
+==========================================================*/
+
+.flip-x{
+
+    animation:flipX .8s both;
+
+    backface-visibility:hidden;
+
+}
+
+@keyframes flipX{
+
+    from{
+
+        opacity:0;
+
+        transform:perspective(800px) rotateX(-90deg);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:perspective(800px) rotateX(0);
+
+    }
+
+}
+
+/*==========================================================
+                    FLIP Y
+==========================================================*/
+
+.flip-y{
+
+    animation:flipY .8s both;
+
+    backface-visibility:hidden;
+
+}
+
+@keyframes flipY{
+
+    from{
+
+        opacity:0;
+
+        transform:perspective(800px) rotateY(-90deg);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:perspective(800px) rotateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    BOUNCE IN
+==========================================================*/
+
+.bounce-in{
+
+    animation:bounceIn .8s both;
+
+}
+
+@keyframes bounceIn{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(.3);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.08);
+
+    }
+
+    70%{
+
+        transform:scale(.95);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    ELASTIC
+==========================================================*/
+
+.elastic{
+
+    animation:elastic .9s both;
+
+}
+
+@keyframes elastic{
+
+    0%{
+
+        transform:scale(.8);
+
+    }
+
+    40%{
+
+        transform:scale(1.08);
+
+    }
+
+    60%{
+
+        transform:scale(.95);
+
+    }
+
+    80%{
+
+        transform:scale(1.03);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    SLIDE LEFT
+==========================================================*/
+
+.slide-left{
+
+    animation:slideLeft .7s var(--ease) both;
+
+}
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(100px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================================
+                    SLIDE RIGHT
+==========================================================*/
+
+.slide-right{
+
+    animation:slideRight .7s var(--ease) both;
+
+}
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-100px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================================
+                    SLIDE UP
+==========================================================*/
+
+.slide-up{
+
+    animation:slideUp .7s var(--ease) both;
+
+}
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    SLIDE DOWN
+==========================================================*/
+
+.slide-down{
+
+    animation:slideDown .7s var(--ease) both;
+
+}
+
+@keyframes slideDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/*==========================================================
+                    FLOATING
+==========================================================*/
+
+.floating{
+
+    animation:floating 4s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    BOBBING
+==========================================================*/
+
+.bobbing{
+
+    animation:bobbing 3s ease-in-out infinite;
+
+}
+
+@keyframes bobbing{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    25%{
+
+        transform:translateY(-6px);
+
+    }
+
+    50%{
+
+        transform:translateY(0);
+
+    }
+
+    75%{
+
+        transform:translateY(6px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    PULSE
+==========================================================*/
+
+.pulse{
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    HEARTBEAT
+==========================================================*/
+
+.heartbeat{
+
+    animation:heartbeat 1.5s infinite;
+
+}
+
+@keyframes heartbeat{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    15%{
+
+        transform:scale(1.18);
+
+    }
+
+    30%{
+
+        transform:scale(1);
+
+    }
+
+    45%{
+
+        transform:scale(1.12);
+
+    }
+
+    60%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    WIGGLE
+==========================================================*/
+
+.wiggle{
+
+    animation:wiggle 1.8s infinite;
+
+}
+
+@keyframes wiggle{
+
+    0%{
+
+        transform:rotate(0);
+
+    }
+
+    25%{
+
+        transform:rotate(-4deg);
+
+    }
+
+    50%{
+
+        transform:rotate(4deg);
+
+    }
+
+    75%{
+
+        transform:rotate(-2deg);
+
+    }
+
+    100%{
+
+        transform:rotate(0);
+
+    }
+
+}
+
+/*==========================================================
+                    SHAKE
+==========================================================*/
+
+.shake{
+
+    animation:shake .7s;
+
+}
+
+@keyframes shake{
+
+    0%{transform:translateX(0);}
+
+    20%{transform:translateX(-8px);}
+
+    40%{transform:translateX(8px);}
+
+    60%{transform:translateX(-6px);}
+
+    80%{transform:translateX(6px);}
+
+    100%{transform:translateX(0);}
+
+}
+
+/*==========================================================
+                    SWING
+==========================================================*/
+
+.swing{
+
+    transform-origin:top center;
+
+    animation:swing 2s infinite;
+
+}
+
+@keyframes swing{
+
+    20%{
+
+        transform:rotate(10deg);
+
+    }
+
+    40%{
+
+        transform:rotate(-8deg);
+
+    }
+
+    60%{
+
+        transform:rotate(5deg);
+
+    }
+
+    80%{
+
+        transform:rotate(-3deg);
+
+    }
+
+    100%{
+
+        transform:rotate(0);
+
+    }
+
+}
+
+/*==========================================================
+                    BREATHING
+==========================================================*/
+
+.breathing{
+
+    animation:breathing 4s ease-in-out infinite;
+
+}
+
+@keyframes breathing{
+
+    0%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        transform:scale(1.04);
+
+        opacity:.92;
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/*==========================================================
+                    GLOW
+==========================================================*/
+
+.glow{
+
+    animation:glow 2.5s ease-in-out infinite;
+
+}
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 0 rgba(155,106,67,0);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 30px rgba(155,106,67,.45);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(155,106,67,0);
+
+    }
+
+}
+
+/*==========================================================
+                    ROTATE LOOP
+==========================================================*/
+
+.rotate-loop{
+
+    animation:rotateLoop 12s linear infinite;
+
+}
+
+@keyframes rotateLoop{
+
+    from{
+
+        transform:rotate(0);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+/*==========================================================
+                    SPINNER LOADER
+==========================================================*/
+
+.spinner{
+
+    width:60px;
+
+    height:60px;
+
+    border:6px solid rgba(155,106,67,.15);
+
+    border-top-color:var(--primary);
+
+    border-radius:50%;
+
+    animation:spinner 1s linear infinite;
+
+}
+
+@keyframes spinner{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==========================================================
+                    RIPPLE EFFECT
+==========================================================*/
+
+.ripple{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.ripple::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(255,255,255,.35);
+
+    border-radius:inherit;
+
+    transform:scale(0);
+
+    opacity:0;
+
+}
+
+.ripple:active::after{
+
+    animation:ripple .5s ease-out;
+
+}
+
+@keyframes ripple{
+
+    0%{
+
+        transform:scale(0);
+
+        opacity:.7;
+
+    }
+
+    100%{
+
+        transform:scale(2.5);
+
+        opacity:0;
+
+    }
+
+}
+
+/*==========================================================
+                    SHIMMER
+==========================================================*/
+
+.shimmer{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:#ececec;
+
+}
+
+.shimmer::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-150%;
+
+    width:80%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.7),
+
+        transparent
+
+    );
+
+    animation:shimmer 1.5s infinite;
+
+}
+
+@keyframes shimmer{
+
+    to{
+
+        left:150%;
+
+    }
+
+}
+
+/*==========================================================
+                    SKELETON
+==========================================================*/
+
+.skeleton{
+
+    background:#e6e6e6;
+
+    border-radius:12px;
+
+    animation:skeleton 1.6s ease-in-out infinite;
+
+}
+
+@keyframes skeleton{
+
+    0%{
+
+        opacity:.45;
+
+    }
+
+    50%{
+
+        opacity:.85;
+
+    }
+
+    100%{
+
+        opacity:.45;
+
+    }
+
+}
+
+/*==========================================================
+                    DOT LOADER
+==========================================================*/
+
+.dot-loader{
+
+    display:flex;
+
+    gap:10px;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.dot-loader span{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    animation:dotBounce .6s infinite alternate;
+
+}
+
+.dot-loader span:nth-child(2){
+
+    animation-delay:.2s;
+
+}
+
+.dot-loader span:nth-child(3){
+
+    animation-delay:.4s;
+
+}
+
+@keyframes dotBounce{
+
+    from{
+
+        transform:translateY(0);
+
+        opacity:.5;
+
+    }
+
+    to{
+
+        transform:translateY(-12px);
+
+        opacity:1;
+
+    }
+
+}
+
+/*==========================================================
+                    WAVE LOADER
+==========================================================*/
+
+.wave-loader{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-end;
+
+    gap:6px;
+
+    height:50px;
+
+}
+
+.wave-loader span{
+
+    width:8px;
+
+    height:20px;
+
+    border-radius:20px;
+
+    background:var(--primary);
+
+    animation:wave 1s ease-in-out infinite;
+
+}
+
+.wave-loader span:nth-child(2){
+
+    animation-delay:.1s;
+
+}
+
+.wave-loader span:nth-child(3){
+
+    animation-delay:.2s;
+
+}
+
+.wave-loader span:nth-child(4){
+
+    animation-delay:.3s;
+
+}
+
+.wave-loader span:nth-child(5){
+
+    animation-delay:.4s;
+
+}
+
+@keyframes wave{
+
+    0%{
+
+        height:20px;
+
+    }
+
+    50%{
+
+        height:45px;
+
+    }
+
+    100%{
+
+        height:20px;
+
+    }
+
+}
+
+/*==========================================================
+                    PROGRESS BAR
+==========================================================*/
+
+.progress-loader{
+
+    width:100%;
+
+    height:6px;
+
+    border-radius:999px;
+
+    background:#ececec;
+
+    overflow:hidden;
+
+}
+
+.progress-loader::before{
+
+    content:"";
+
+    display:block;
+
+    width:35%;
+
+    height:100%;
+
+    background:var(--primary);
+
+    animation:progressMove 1.5s ease-in-out infinite;
+
+}
+
+@keyframes progressMove{
+
+    0%{
+
+        transform:translateX(-120%);
+
+    }
+
+    100%{
+
+        transform:translateX(320%);
+
+    }
+
+}
+
+/*==========================================================
+                    LOADER FADE OUT
+==========================================================*/
+
+.loader-hide{
+
+    animation:loaderHide .5s ease forwards;
+
+}
+
+@keyframes loaderHide{
+
+    to{
+
+        opacity:0;
+
+        visibility:hidden;
+
+    }
+
+}
+/*==========================================================
+                    CARD HOVER
+==========================================================*/
+
+.hover-lift{
+
+    transition:transform .35s ease, box-shadow .35s ease;
+
+}
+
+.hover-lift:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+}
+
+/*==========================================================
+                    IMAGE ZOOM
+==========================================================*/
+
+.hover-zoom{
+
+    overflow:hidden;
+
+}
+
+.hover-zoom img{
+
+    transition:transform .6s ease;
+
+}
+
+.hover-zoom:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/*==========================================================
+                    IMAGE ROTATE
+==========================================================*/
+
+.hover-rotate{
+
+    overflow:hidden;
+
+}
+
+.hover-rotate img{
+
+    transition:transform .6s ease;
+
+}
+
+.hover-rotate:hover img{
+
+    transform:scale(1.05) rotate(2deg);
+
+}
+
+/*==========================================================
+                    BUTTON SHINE
+==========================================================*/
+
+.btn-shine{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn-shine::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.5),
+
+        transparent
+
+    );
+
+    transform:skewX(-25deg);
+
+}
+
+.btn-shine:hover::before{
+
+    animation:buttonShine .8s;
+
+}
+
+@keyframes buttonShine{
+
+    to{
+
+        left:150%;
+
+    }
+
+}
+
+/*==========================================================
+                    ICON BOUNCE
+==========================================================*/
+
+.icon-bounce:hover i{
+
+    animation:iconBounce .6s;
+
+}
+
+@keyframes iconBounce{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    30%{
+
+        transform:translateY(-8px);
+
+    }
+
+    60%{
+
+        transform:translateY(4px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    UNDERLINE
+==========================================================*/
+
+.link-underline{
+
+    position:relative;
+
+}
+
+.link-underline::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-4px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.35s;
+
+}
+
+.link-underline:hover::after{
+
+    width:100%;
+
+}
+
+/*==========================================================
+                    GLOW HOVER
+==========================================================*/
+
+.hover-glow{
+
+    transition:.35s;
+
+}
+
+.hover-glow:hover{
+
+    box-shadow:0 0 25px rgba(155,106,67,.35);
+
+}
+
+/*==========================================================
+                    SCALE HOVER
+==========================================================*/
+
+.hover-scale{
+
+    transition:.35s;
+
+}
+
+.hover-scale:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*==========================================================
+                    TILT HOVER
+==========================================================*/
+
+.hover-tilt{
+
+    transition:transform .35s ease;
+
+}
+
+.hover-tilt:hover{
+
+    transform:rotate(-2deg) scale(1.03);
+
+}
+
+/*==========================================================
+                    PRODUCT IMAGE
+==========================================================*/
+
+.product-hover{
+
+    overflow:hidden;
+
+}
+
+.product-hover img{
+
+    transition:transform .6s ease, filter .6s ease;
+
+}
+
+.product-hover:hover img{
+
+    transform:scale(1.1);
+
+    filter:brightness(1.05);
+
+}
+
+/*==========================================================
+                    PRODUCT ACTIONS
+==========================================================*/
+
+.product-hover .product-actions{
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:.35s;
+
+}
+
+.product-hover:hover .product-actions{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==========================================================
+                    BORDER GLOW
+==========================================================*/
+
+.border-glow{
+
+    transition:.35s;
+
+}
+
+.border-glow:hover{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 3px rgba(155,106,67,.12);
+
+}
+
+/*==========================================================
+                    ROTATE ICON
+==========================================================*/
+
+.rotate-icon:hover i{
+
+    transform:rotate(180deg);
+
+    transition:.5s;
+
+}
+
+/*==========================================================
+                    FLOAT HOVER
+==========================================================*/
+
+.float-hover{
+
+    transition:.35s;
+
+}
+
+.float-hover:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/*==========================================================
+                    SOFT SHADOW
+==========================================================*/
+
+.soft-shadow{
+
+    transition:.35s;
+
+}
+
+.soft-shadow:hover{
+
+    box-shadow:0 25px 60px rgba(0,0,0,.15);
+
+}
+/*==========================================================
+                    REVEAL ON SCROLL
+==========================================================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==========================================================
+                    REVEAL LEFT
+==========================================================*/
+
+.reveal-left{
+
+    opacity:0;
+
+    transform:translateX(-80px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.reveal-left.active{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+/*==========================================================
+                    REVEAL RIGHT
+==========================================================*/
+
+.reveal-right{
+
+    opacity:0;
+
+    transform:translateX(80px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.reveal-right.active{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+/*==========================================================
+                    REVEAL SCALE
+==========================================================*/
+
+.reveal-scale{
+
+    opacity:0;
+
+    transform:scale(.85);
+
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+
+}
+
+.reveal-scale.active{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+/*==========================================================
+                    REVEAL ROTATE
+==========================================================*/
+
+.reveal-rotate{
+
+    opacity:0;
+
+    transform:rotate(-6deg) scale(.9);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.reveal-rotate.active{
+
+    opacity:1;
+
+    transform:rotate(0) scale(1);
+
+}
+
+/*==========================================================
+                    BLUR REVEAL
+==========================================================*/
+
+.blur-reveal{
+
+    opacity:0;
+
+    filter:blur(12px);
+
+    transition:
+        opacity .8s ease,
+        filter .8s ease;
+
+}
+
+.blur-reveal.active{
+
+    opacity:1;
+
+    filter:blur(0);
+
+}
+
+/*==========================================================
+                    CLIP REVEAL
+==========================================================*/
+
+.clip-reveal{
+
+    clip-path:inset(0 100% 0 0);
+
+    transition:clip-path .8s ease;
+
+}
+
+.clip-reveal.active{
+
+    clip-path:inset(0 0 0 0);
+
+}
+
+/*==========================================================
+                    ZOOM REVEAL
+==========================================================*/
+
+.zoom-reveal{
+
+    opacity:0;
+
+    transform:scale(.7);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.zoom-reveal.active{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+/*==========================================================
+                    STAGGER DELAYS
+==========================================================*/
+
+.stagger>*{
+
+    opacity:0;
+
+    transform:translateY(30px);
+
+}
+
+.stagger.active>*{
+
+    animation:staggerFade .7s forwards;
+
+}
+
+.stagger.active>*:nth-child(1){animation-delay:.1s;}
+.stagger.active>*:nth-child(2){animation-delay:.2s;}
+.stagger.active>*:nth-child(3){animation-delay:.3s;}
+.stagger.active>*:nth-child(4){animation-delay:.4s;}
+.stagger.active>*:nth-child(5){animation-delay:.5s;}
+.stagger.active>*:nth-child(6){animation-delay:.6s;}
+
+@keyframes staggerFade{
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================================
+                    PARALLAX HELPERS
+==========================================================*/
+
+.parallax-slow{
+
+    transform:translateY(var(--parallax-offset,0));
+
+    transition:transform .2s linear;
+
+}
+
+.parallax-medium{
+
+    transform:translateY(calc(var(--parallax-offset,0) * .6));
+
+    transition:transform .2s linear;
+
+}
+
+.parallax-fast{
+
+    transform:translateY(calc(var(--parallax-offset,0) * .3));
+
+    transition:transform .2s linear;
+
+}
+
+/*==========================================================
+                    FADE CASCADE
+==========================================================*/
+
+.fade-cascade>*{
+
+    opacity:0;
+
+    animation:fadeCascade .8s forwards;
+
+}
+
+.fade-cascade>*:nth-child(1){animation-delay:.1s;}
+.fade-cascade>*:nth-child(2){animation-delay:.2s;}
+.fade-cascade>*:nth-child(3){animation-delay:.3s;}
+.fade-cascade>*:nth-child(4){animation-delay:.4s;}
+.fade-cascade>*:nth-child(5){animation-delay:.5s;}
+.fade-cascade>*:nth-child(6){animation-delay:.6s;}
+
+@keyframes fadeCascade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/*==========================================================
+                    MODAL ANIMATIONS
+==========================================================*/
+
+.modal{
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:
+        opacity .35s ease,
+        visibility .35s ease;
+
+}
+
+.modal.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.modal-content{
+
+    transform:translateY(40px) scale(.95);
+
+    opacity:0;
+
+    transition:
+        transform .4s ease,
+        opacity .4s ease;
+
+}
+
+.modal.active .modal-content{
+
+    transform:translateY(0) scale(1);
+
+    opacity:1;
+
+}
+
+/*==========================================================
+                    MINI CART
+==========================================================*/
+
+.mini-cart{
+
+    transform:translateX(100%);
+
+    transition:
+        transform .45s cubic-bezier(.22,.61,.36,1);
+
+}
+
+.mini-cart.active{
+
+    transform:translateX(0);
+
+}
+
+.cart-overlay{
+
+    transition:opacity .35s ease;
+
+}
+
+/*==========================================================
+                    MOBILE MENU
+==========================================================*/
+
+.navbar{
+
+    transition:
+        transform .45s ease,
+        opacity .35s ease;
+
+}
+
+.navbar.active{
+
+    animation:menuSlide .45s ease forwards;
+
+}
+
+@keyframes menuSlide{
+
+    from{
+
+        transform:translateX(100%);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateX(0);
+
+        opacity:1;
+
+    }
+
+}
+
+/*==========================================================
+                    DROPDOWN
+==========================================================*/
+
+.dropdown-menu{
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(15px);
+
+    transition:
+        opacity .3s ease,
+        transform .3s ease,
+        visibility .3s;
+
+}
+
+.dropdown:hover .dropdown-menu,
+
+.dropdown.active .dropdown-menu{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+/*==========================================================
+                    TOAST
+==========================================================*/
+
+.toast{
+
+    position:fixed;
+
+    top:30px;
+
+    inset-inline-end:30px;
+
+    min-width:320px;
+
+    max-width:420px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:18px 22px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+    transform:translateX(120%);
+
+    opacity:0;
+
+    z-index:5000;
+
+}
+
+.toast.show{
+
+    animation:toastIn .45s forwards;
+
+}
+
+.toast.hide{
+
+    animation:toastOut .35s forwards;
+
+}
+
+@keyframes toastIn{
+
+    from{
+
+        transform:translateX(120%);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateX(0);
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes toastOut{
+
+    from{
+
+        transform:translateX(0);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateX(120%);
+
+        opacity:0;
+
+    }
+
+}
+
+/*==========================================================
+                SUCCESS / ERROR TOAST
+==========================================================*/
+
+.toast-success{
+
+    border-inline-start:5px solid #28a745;
+
+}
+
+.toast-error{
+
+    border-inline-start:5px solid #dc3545;
+
+}
+
+.toast-warning{
+
+    border-inline-start:5px solid #f4b400;
+
+}
+
+.toast-info{
+
+    border-inline-start:5px solid var(--primary);
+
+}
+
+/*==========================================================
+                    BADGE PULSE
+==========================================================*/
+
+.badge-pulse{
+
+    animation:badgePulse 1.5s infinite;
+
+}
+
+@keyframes badgePulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.18);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================================
+                    CART SHAKE
+==========================================================*/
+
+.cart-shake{
+
+    animation:cartShake .6s;
+
+}
+
+@keyframes cartShake{
+
+    0%{
+
+        transform:translateX(0);
+
+    }
+
+    20%{
+
+        transform:translateX(-6px);
+
+    }
+
+    40%{
+
+        transform:translateX(6px);
+
+    }
+
+    60%{
+
+        transform:translateX(-5px);
+
+    }
+
+    80%{
+
+        transform:translateX(5px);
+
+    }
+
+    100%{
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================================
+                    MENU ITEM STAGGER
+==========================================================*/
+
+.navbar.active li{
+
+    opacity:0;
+
+    animation:menuItemFade .5s forwards;
+
+}
+
+.navbar.active li:nth-child(1){animation-delay:.10s;}
+.navbar.active li:nth-child(2){animation-delay:.18s;}
+.navbar.active li:nth-child(3){animation-delay:.26s;}
+.navbar.active li:nth-child(4){animation-delay:.34s;}
+.navbar.active li:nth-child(5){animation-delay:.42s;}
+.navbar.active li:nth-child(6){animation-delay:.50s;}
+
+@keyframes menuItemFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+/*==========================================================
+                ANIMATION UTILITIES
+==========================================================*/
+
+.animate{
+
+    animation-fill-mode:both;
+
+}
+
+.animate-infinite{
+
+    animation-iteration-count:infinite;
+
+}
+
+.animate-once{
+
+    animation-iteration-count:1;
+
+}
+
+/*==========================================================
+                DURATION CLASSES
+==========================================================*/
+
+.duration-fast{
+
+    animation-duration:.3s !important;
+
+}
+
+.duration-normal{
+
+    animation-duration:.6s !important;
+
+}
+
+.duration-slow{
+
+    animation-duration:1s !important;
+
+}
+
+.duration-extra{
+
+    animation-duration:1.5s !important;
+
+}
+
+/*==========================================================
+                DELAY CLASSES
+==========================================================*/
+
+.delay-100{
+
+    animation-delay:.1s !important;
+
+}
+
+.delay-200{
+
+    animation-delay:.2s !important;
+
+}
+
+.delay-300{
+
+    animation-delay:.3s !important;
+
+}
+
+.delay-400{
+
+    animation-delay:.4s !important;
+
+}
+
+.delay-500{
+
+    animation-delay:.5s !important;
+
+}
+
+.delay-700{
+
+    animation-delay:.7s !important;
+
+}
+
+.delay-1000{
+
+    animation-delay:1s !important;
+
+}
+
+/*==========================================================
+                ITERATION CLASSES
+==========================================================*/
+
+.repeat-2{
+
+    animation-iteration-count:2;
+
+}
+
+.repeat-3{
+
+    animation-iteration-count:3;
+
+}
+
+.repeat-infinite{
+
+    animation-iteration-count:infinite;
+
+}
+
+/*==========================================================
+                TIMING FUNCTIONS
+==========================================================*/
+
+.ease-linear{
+
+    animation-timing-function:linear !important;
+
+}
+
+.ease-in{
+
+    animation-timing-function:ease-in !important;
+
+}
+
+.ease-out{
+
+    animation-timing-function:ease-out !important;
+
+}
+
+.ease-in-out{
+
+    animation-timing-function:ease-in-out !important;
+
+}
+
+/*==========================================================
+                HOVER HELPERS
+==========================================================*/
+
+.hover-play:hover{
+
+    animation-play-state:running;
+
+}
+
+.hover-pause:hover{
+
+    animation-play-state:paused;
+
+}
+
+/*==========================================================
+                PERFORMANCE
+==========================================================*/
+
+.fade-in,
+
+.fade-up,
+
+.fade-down,
+
+.fade-left,
+
+.fade-right,
+
+.zoom-in,
+
+.zoom-out,
+
+.slide-left,
+
+.slide-right,
+
+.slide-up,
+
+.slide-down,
+
+.floating,
+
+.pulse,
+
+.hover-lift,
+
+.hover-scale,
+
+.product-card,
+
+.category-card,
+
+.feature-card,
+
+.testimonial-card,
+
+.modal-content,
+
+.mini-cart{
+
+    will-change:transform, opacity;
+
+    backface-visibility:hidden;
+
+    transform:translateZ(0);
+
+}
+
+/*==========================================================
+                GPU ACCELERATION
+==========================================================*/
+
+.hero-image,
+
+.product-image,
+
+.gallery-grid img,
+
+.category-card img{
+
+    transform:translate3d(0,0,0);
+
+}
+
+/*==========================================================
+                REDUCED MOTION
+==========================================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    *,
+
+    *::before,
+
+    *::after{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
+
+/*==========================================================
+                PRINT
+==========================================================*/
+
+@media print{
+
+    *{
+
+        animation:none !important;
+
+        transition:none !important;
+
+    }
+
+}
+
+/*==========================================================
+                FINAL TOUCH
+==========================================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    overflow-x:hidden;
+
+}
+
+/*==========================================================
+                END OF ANIMATIONS.CSS
+==========================================================*/
